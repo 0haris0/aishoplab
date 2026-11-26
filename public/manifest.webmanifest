@@ -1,0 +1,16 @@
+{
+  "name": "AiShopLab — Autonomous Intelligence for Modern Commerce",
+  "short_name": "AiShopLab",
+  "description": "AI-native operating systems, semantic catalog engines, and real-time profit intelligence for high-growth Shopify brands.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#050507",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

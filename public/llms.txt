@@ -1,0 +1,28 @@
+# AiShopLab — Autonomous Intelligence for Modern Commerce
+
+> AiShopLab OÜ architects AI-native operating systems, semantic catalog engines, and real-time profit intelligence for high-growth Shopify brands.
+
+## Flagship Product: NexGen AI — Store Growth OS
+- Product Page: https://aishoplab.com/nexgen
+- Shopify App Store: https://apps.shopify.com/analytics-app-2
+- Privacy Policy: https://aishoplab.com/nexgen/policy
+
+### Core Capabilities
+1. **Home / Cockpit & Issue Center**: Daily executive Morning Briefing via Resend and 1-Click Action Dispatcher for prioritized profit, inventory, and GEO fixes.
+2. **True Profit Radar (Analytics)**: Database-level Prisma aggregations computing real-time Revenue − COGS − Ad Spend − Shipping & Fees in under 35ms.
+3. **14-Day Stockout Radar & Local TopoJSON WorldMap**: Weighted SKU sales velocity forecasting to prevent stockouts 14 days early, plus geographic net margin visibility.
+4. **36-Check AI Optimizer & GEO Engine**: Audits and optimizes Shopify product titles, descriptions, JSON-LD, Shopify Metafields, and live `/llms.txt` endpoints for Google, ChatGPT Shopping, and Perplexity.
+5. **Bulk Engine, Auto-Blog & Multilingual Localization**: SHA-256 delta-synced embeddings (`pgvector` HNSW), profit-aware GEO buying guides, and simultaneous multi-language catalog & metafield localization (EN, DE, FR, ES, and more).
+
+### Pricing (Billed Natively Through Shopify)
+- **Free Trial**: $0 / 14 days — Complete 36-Check AI Store Audit, Cockpit preview, True Profit Radar snapshot.
+- **Starter**: $19.99 / month — True Profit Radar, Morning Briefing, Core 36-Check AI Optimizer & Diff (up to 250 active SKUs).
+- **Growth (Most Popular)**: $49.99 / month — Full 36-Check GEO & live `/llms.txt`, 14-Day Stockout Radar, Bulk Optimizer (SHA-256 Delta Sync), AI Copywriter, Auto-Blog & WorldMap.
+- **Scale**: $99.99 / month — Unlimited Multilingual Localization, `pgvector` Search API & Key Management, priority Inngest pipelines, Enterprise IP Allowlist & SLA.
+
+## Company & Operations
+- Legal Entity: AiShopLab OÜ
+- Engineering & AI R&D Hub: Sarajevo, Bosnia & Herzegovina
+- EU Corporate Operations: Paju 1a, 50603 Tartu, Estonia
+- Security & Compliance: Shopify OAuth 2.0, App Bridge JWT session tokens, GDPR automated webhook compliance.
+- Contact: nexgen@aishoplab.com

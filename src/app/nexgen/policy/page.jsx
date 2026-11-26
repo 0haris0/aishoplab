@@ -1,5 +1,14 @@
 import Container from '@/components/Container';
 
+export const metadata = {
+  title: 'NexGen Privacy Policy',
+  description:
+    'Privacy Policy for NexGen AI by AiShopLab OÜ — explaining Shopify data usage, GDPR compliance, security, and merchant controls.',
+  alternates: {
+    canonical: '/nexgen/policy',
+  },
+};
+
 const contactEmail = 'nexgen@aishoplab.com';
 
 const NexGenPolicy = () => {
