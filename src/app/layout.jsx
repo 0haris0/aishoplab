@@ -1,33 +1,39 @@
-import RootLayout from '@/components/RootLayout';
+import SiteShell from '@/components/SiteShell';
 import './globals.css';
-import ReactGA from 'react-ga4';
 
 export const metadata = {
-  title: 'Ai Shop Lab | Shopify and Full-Stack Product Engineering',
+  title: 'AiShopLab — Autonomous Intelligence for Modern Commerce',
   description:
-    'Ai Shop Lab builds Shopify solutions, web applications, analytics platforms, and AI-assisted business workflows.',
-  image: '/images/social.jpg',
-  url: 'https://aishoplab.com',
-  type: 'website',
+    'We architect AI-native operating systems, semantic catalog engines, and real-time profit intelligence for high-growth Shopify brands.',
   keywords: [
-    'Shopify app development',
-    'full-stack development',
-    'AI product optimization',
-    'e-commerce software',
-    'web application development',
+    'AiShopLab',
+    'NexGen AI',
+    'Shopify Store Growth OS',
+    'Generative Engine Optimization',
+    'llms.txt',
+    'True Profit Radar',
+    'Shopify AI optimization',
   ],
 };
 
-export default function Layout({children}) {
-  ReactGA.initialize('G-5FCRRZPEDL');
-
+export default function Layout({ children }) {
   return (
-    <html
-      lang="en"
-      className="h-full bg-neutral-950 text-base antialiased text-neutral-100"
-    >
-      <body className="flex min-h-full flex-col">
-        <RootLayout>{children}</RootLayout>
+    <html lang="en" className="scroll-smooth antialiased">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="bg-obsidian text-[#FAFAFA] selection:bg-white selection:text-obsidian">
+        <SiteShell>{children}</SiteShell>
       </body>
     </html>
   );

@@ -11,12 +11,21 @@ module.exports = {
       borderRadius: {
         "4xl": "2.5rem",
       },
+      colors: {
+        obsidian: "#050507",
+        surface: "#0C0C10",
+        elevated: "#13131A",
+        paper: "#FAFAFA",
+        ink: "#09090B",
+      },
+      letterSpacing: {
+        display: "-0.04em",
+        tighter: "-0.03em",
+      },
       fontFamily: {
-        sans: ["Mona Sans", ...defaultTheme.fontFamily.sans],
-        display: [
-          ["Mona Sans", ...defaultTheme.fontFamily.sans],
-          { fontVariationSettings: '"wdth" 125' },
-        ],
+        sans: ["Inter", "-apple-system", "BlinkMacSystemFont", ...defaultTheme.fontFamily.sans],
+        mono: ["JetBrains Mono", "ui-monospace", "SFMono-Regular", ...defaultTheme.fontFamily.mono],
+        display: ["Inter", "-apple-system", "BlinkMacSystemFont", ...defaultTheme.fontFamily.sans],
       },
     },
   },
