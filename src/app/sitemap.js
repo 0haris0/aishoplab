@@ -1,68 +1,45 @@
-import blogs from './blog/blogs.json';
+import { getAllBlogPosts } from '@/data/blogPosts';
 
 export const dynamic = 'force-static';
 
 const BASE_URL = 'https://aishoplab.com';
 
 export default function sitemap() {
-  const now = new Date();
+  const posts = getAllBlogPosts();
+  const latestBlogDate = posts[0]?.updatedAt || posts[0]?.publishedAt || '2026-12-10';
 
   const staticRoutes = [
     {
       url: `${BASE_URL}/`,
-      lastModified: now,
+      lastModified: '2026-12-10',
       changeFrequency: 'weekly',
       priority: 1.0,
     },
     {
-      url: `${BASE_URL}/nexgen`,
-      lastModified: now,
+      url: `${BASE_URL}/nexgen/`,
+      lastModified: '2026-12-10',
       changeFrequency: 'weekly',
       priority: 1.0,
     },
     {
-      url: `${BASE_URL}/nexgen/policy`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${BASE_URL}/about`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: `${BASE_URL}/work`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: `${BASE_URL}/process`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${BASE_URL}/blog`,
-      lastModified: now,
+      url: `${BASE_URL}/blog/`,
+      lastModified: latestBlogDate,
       changeFrequency: 'weekly',
-      priority: 0.7,
+      priority: 0.8,
     },
     {
-      url: `${BASE_URL}/contact`,
-      lastModified: now,
+      url: `${BASE_URL}/nexgen/policy/`,
+      lastModified: '2026-07-03',
       changeFrequency: 'monthly',
-      priority: 0.6,
+      priority: 0.4,
     },
   ];
 
-  const blogRoutes = blogs.map((post) => ({
-    url: `${BASE_URL}/blog/${post.id}`,
-    lastModified: now,
+  const blogRoutes = posts.map((post) => ({
+    url: `${BASE_URL}/blog/${post.slug}/`,
+    lastModified: post.updatedAt || post.publishedAt,
     changeFrequency: 'monthly',
-    priority: 0.5,
+    priority: 0.7,
   }));
 
   return [...staticRoutes, ...blogRoutes];

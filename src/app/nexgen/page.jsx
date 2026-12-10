@@ -1,6 +1,6 @@
 import NexGenClient from '@/components/NexGenClient';
 
-const NEXGEN_URL = 'https://aishoplab.com/nexgen';
+const NEXGEN_URL = 'https://aishoplab.com/nexgen/';
 
 export const metadata = {
   title: 'NexGen AI — Store Growth OS for Shopify (True Profit, GEO & llms.txt)',
@@ -18,7 +18,7 @@ export const metadata = {
     'Shopify multilingual SEO',
   ],
   alternates: {
-    canonical: '/nexgen',
+    canonical: '/nexgen/',
   },
   openGraph: {
     title: 'NexGen AI — Store Growth OS for Shopify',

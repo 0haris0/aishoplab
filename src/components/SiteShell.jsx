@@ -19,8 +19,11 @@ function SiteShellInner({ children }) {
   const { openInstallModal, showToast } = useSite();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const isNexgen = pathname?.startsWith('/nexgen');
-  const isHome = pathname === '/';
+  const normalizedPath =
+    pathname && pathname !== '/' ? pathname.replace(/\/+$/, '') : pathname;
+  const isNexgen = normalizedPath?.startsWith('/nexgen');
+  const isBlog = normalizedPath?.startsWith('/blog');
+  const isHome = normalizedPath === '/';
 
   useEffect(() => {
     try {
@@ -36,13 +39,13 @@ function SiteShellInner({ children }) {
 
   const goToAudit = () => {
     setMobileMenuOpen(false);
-    if (pathname === '/nexgen') {
+    if (normalizedPath === '/nexgen') {
       scrollToId('nx-audit-box', 124);
       setTimeout(() => {
         document.getElementById('audit-domain-input')?.focus();
       }, 380);
     } else {
-      router.push('/nexgen#nx-audit-box');
+      router.push('/nexgen/#nx-audit-box');
     }
   };
 
@@ -50,7 +53,7 @@ function SiteShellInner({ children }) {
     setMobileMenuOpen(false);
     if (isHome) {
       scrollToId('home-technology', 76);
-    } else if (pathname === '/nexgen') {
+    } else if (normalizedPath === '/nexgen') {
       scrollToId('nx-modules', 124);
     } else {
       router.push('/#home-technology');
@@ -68,10 +71,10 @@ function SiteShellInner({ children }) {
 
   const goToPricing = () => {
     setMobileMenuOpen(false);
-    if (pathname === '/nexgen') {
+    if (normalizedPath === '/nexgen') {
       scrollToId('nx-pricing', 124);
     } else {
-      router.push('/nexgen#nx-pricing');
+      router.push('/nexgen/#nx-pricing');
     }
   };
 
@@ -111,7 +114,7 @@ function SiteShellInner({ children }) {
                 <span className="hidden sm:inline">aishoplab.com</span> /
               </Link>
               <Link
-                href="/nexgen"
+                href="/nexgen/"
                 className={`px-2.5 py-1 rounded-full transition-all duration-150 ${
                   isNexgen
                     ? 'bg-white text-obsidian font-medium'
@@ -124,13 +127,13 @@ function SiteShellInner({ children }) {
             </div>
           </div>
 
-          {/* Center: Strictly 4 Navigation Links */}
+          {/* Center: Navigation Links */}
           <nav
             className="hidden md:flex items-center gap-7 text-[13px] font-medium text-zinc-400"
             aria-label="Primary Navigation"
           >
             <Link
-              href="/nexgen"
+              href="/nexgen/"
               className={`hover:text-white transition-colors ${
                 isNexgen ? 'text-white' : ''
               }`}
@@ -158,6 +161,14 @@ function SiteShellInner({ children }) {
             >
               Company
             </button>
+            <Link
+              href="/blog/"
+              className={`hover:text-white transition-colors ${
+                isBlog ? 'text-white' : ''
+              }`}
+            >
+              Blog
+            </Link>
           </nav>
 
           {/* Right: Single Clean CTA + Mobile Menu Toggle */}
@@ -201,7 +212,7 @@ function SiteShellInner({ children }) {
             className="md:hidden bg-surface border-b border-white/[0.08] px-4 py-4 space-y-1"
           >
             <Link
-              href="/nexgen"
+              href="/nexgen/"
               onClick={() => setMobileMenuOpen(false)}
               className="block w-full text-left px-3 py-2.5 rounded-lg text-sm text-zinc-200 hover:bg-white/[0.06]"
             >
@@ -228,6 +239,13 @@ function SiteShellInner({ children }) {
             >
               Company
             </button>
+            <Link
+              href="/blog/"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block w-full text-left px-3 py-2.5 rounded-lg text-sm text-zinc-200 hover:bg-white/[0.06]"
+            >
+              Blog
+            </Link>
           </div>
         )}
       </header>
@@ -256,10 +274,16 @@ function SiteShellInner({ children }) {
 
             <div className="flex flex-wrap items-center gap-x-7 gap-y-3 font-medium">
               <Link
-                href="/nexgen"
+                href="/nexgen/"
                 className="hover:text-white transition-colors"
               >
                 NexGen AI
+              </Link>
+              <Link
+                href="/blog/"
+                className="hover:text-white transition-colors"
+              >
+                Blog
               </Link>
               <button
                 type="button"
@@ -283,7 +307,7 @@ function SiteShellInner({ children }) {
                 Pricing
               </button>
               <Link
-                href="/nexgen/policy"
+                href="/nexgen/policy/"
                 className="hover:text-white transition-colors"
               >
                 Privacy

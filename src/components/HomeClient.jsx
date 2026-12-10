@@ -66,14 +66,14 @@ export default function HomeClient() {
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3.5">
             <Link
-              href="/nexgen"
+              href="/nexgen/"
               className="w-full sm:w-auto px-7 py-3.5 rounded-full bg-white text-obsidian text-sm font-medium tracking-[-0.01em] hover:bg-zinc-200 transition-colors text-center"
             >
               Explore NexGen AI
             </Link>
             <button
               type="button"
-              onClick={() => router.push('/nexgen#nx-audit-box')}
+              onClick={() => router.push('/nexgen/#nx-audit-box')}
               className="w-full sm:w-auto px-7 py-3.5 rounded-full bg-transparent text-white border border-white/[0.16] text-sm font-medium tracking-[-0.01em] hover:bg-white/[0.06] transition-colors"
             >
               Run Free AI Audit
@@ -137,7 +137,7 @@ export default function HomeClient() {
             </div>
             <div>
               <Link
-                href="/nexgen"
+                href="/nexgen/"
                 className="inline-flex items-center gap-2 text-sm font-medium text-white hover:text-zinc-300 transition-colors group"
               >
                 <span>Deep dive into NexGen AI</span>
@@ -553,7 +553,7 @@ export default function HomeClient() {
                   14-day free trial • All 5 modules
                 </span>
                 <Link
-                  href="/nexgen"
+                  href="/nexgen/"
                   className="px-4 py-2 rounded-full bg-white text-obsidian text-xs font-medium hover:bg-zinc-200 transition-colors"
                 >
                   Explore Full Architecture →

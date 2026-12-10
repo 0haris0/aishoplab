@@ -37,9 +37,6 @@ export const metadata = {
     'Shopify multilingual localization',
     'pgvector ecommerce search',
   ],
-  alternates: {
-    canonical: '/',
-  },
   robots: {
     index: true,
     follow: true,
@@ -54,7 +51,6 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: SITE_URL,
     siteName: 'AiShopLab',
     title: 'AiShopLab — Autonomous Intelligence for Modern Commerce',
     description:

@@ -3,9 +3,10 @@
 > AiShopLab OÜ architects AI-native operating systems, semantic catalog engines, and real-time profit intelligence for high-growth Shopify brands.
 
 ## Flagship Product: NexGen AI — Store Growth OS
-- Product Page: https://aishoplab.com/nexgen
+- Product Page: https://aishoplab.com/nexgen/
 - Shopify App Store: https://apps.shopify.com/analytics-app-2
-- Privacy Policy: https://aishoplab.com/nexgen/policy
+- Privacy Policy: https://aishoplab.com/nexgen/policy/
+- Blog & Guides: https://aishoplab.com/blog/
 
 ### Core Capabilities
 1. **Home / Cockpit & Issue Center**: Daily executive Morning Briefing via Resend and 1-Click Action Dispatcher for prioritized profit, inventory, and GEO fixes.

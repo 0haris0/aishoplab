@@ -5,7 +5,13 @@ export const metadata = {
   description:
     'Privacy Policy for NexGen AI by AiShopLab OÜ — explaining Shopify data usage, GDPR compliance, security, and merchant controls.',
   alternates: {
-    canonical: '/nexgen/policy',
+    canonical: '/nexgen/policy/',
+  },
+  openGraph: {
+    title: 'NexGen Privacy Policy | AiShopLab',
+    description:
+      'Privacy Policy for NexGen AI by AiShopLab OÜ — explaining Shopify data usage, GDPR compliance, security, and merchant controls.',
+    url: 'https://aishoplab.com/nexgen/policy/',
   },
 };
 
