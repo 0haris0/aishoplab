@@ -27,6 +27,125 @@ export const CATEGORY_LABELS = {
 
 export const blogPosts = [
   {
+    slug: 'nexgen-ai-vs-beprofit-shopify',
+    category: 'comparisons',
+    title:
+      'NexGen AI vs BeProfit: Shopify Profit Tracking & GEO Comparison (2026)',
+    description:
+      'Compare NexGen AI and BeProfit for Shopify profit tracking, COGS, stockout alerts, and AI catalog GEO optimization to pick the right growth stack.',
+    excerpt:
+      'BeProfit focuses on standalone Shopify profit and expense dashboards, while NexGen AI combines True Profit Radar with 14-day stockout velocity and 36-check GEO optimization.',
+    publishedAt: '2026-12-10',
+    updatedAt: '2026-12-10',
+    readTime: '8 min read',
+    author: 'AiShopLab Team',
+    keywords: [
+      'NexGen AI vs BeProfit',
+      'BeProfit alternative Shopify',
+      'Shopify profit tracker comparison',
+      'Shopify True Profit Radar',
+      'Shopify GEO optimization',
+    ],
+    sections: [
+      {
+        heading: 'Profit Dashboards Alone vs. a Full Store Growth OS',
+        paragraphs: [
+          'When Shopify merchants outgrow the native Shopify Analytics overview, one of the first categories they search for is net profit tracking. Gross revenue looks encouraging on a surface dashboard, but without factoring in cost of goods sold (COGS), shipping rates, payment processing fees, refunds, and ad spend, it is impossible to tell which SKUs are actually compounding cash.',
+          'BeProfit is a well-known Shopify profit calculator and financial reporting app built around P&L dashboards, expense tracking, and cohort profitability views. For merchants whose only goal is replacing manual spreadsheets with an automated profit-and-loss view, BeProfit is a familiar starting point.',
+          'NexGen AI — Store Growth OS takes a fundamentally broader operational approach. Alongside real-time True Profit Radar, it embeds 14-Day Stockout Radar, a 36-Check AI & GEO Optimizer, live /llms.txt generation, Auto-Blog, and multilingual localization directly inside one native Shopify Admin OS—connecting profit data directly to inventory protection and organic AI discovery.',
+        ],
+        callout: {
+          title: 'Key Architectural Difference',
+          text: 'BeProfit is primarily a reporting layer that tells you how much net profit you made yesterday. NexGen AI pairs that real-time True Profit layer with 1-click actions to protect inventory and optimize high-margin SKUs for Google, ChatGPT Shopping, and Perplexity.',
+        },
+      },
+      {
+        heading: 'Side-by-Side Comparison: NexGen AI vs. BeProfit',
+        paragraphs: [
+          'Both platforms integrate natively with Shopify to calculate true contribution profit after expenses. The differences emerge once you look at pricing structure, inventory forecasting, and catalog optimization.',
+        ],
+        table: {
+          headers: ['Capability', 'NexGen AI (Store Growth OS)', 'BeProfit'],
+          rows: [
+            [
+              'Pricing model',
+              '14-day Free Trial ($0), Starter ($19.99/mo), Growth ($49.99/mo), Scale ($99.99/mo)',
+              'Order-volume tiered plans (cost increases as monthly order count grows)',
+            ],
+            [
+              'True Net Profit & COGS tracking',
+              'Built-in True Profit Radar (Revenue - COGS - Ad Spend - Shipping - Fees)',
+              'Built-in P&L dashboards, COGS, shipping, and custom expense tracking',
+            ],
+            [
+              '14-Day Stockout Radar & PO alerts',
+              'Included: weighted SKU velocity alerts & supplier PO triggers',
+              'Not a dedicated inventory velocity or supplier PO forecasting engine',
+            ],
+            [
+              '36-Check GEO & /llms.txt optimization',
+              'Included: audits titles, metafields, JSON-LD & publishes live /llms.txt',
+              'Not included (reporting-only tool)',
+            ],
+            [
+              'Multilingual catalog & Auto-Blog',
+              'Included on Growth/Scale plans (30+ languages + profit-aware GEO guides)',
+              'Not included',
+            ],
+            [
+              'Semantic catalog search API',
+              'PostgreSQL pgvector HNSW search API on Scale plan ($99.99/mo)',
+              'Not included',
+            ],
+          ],
+        },
+      },
+      {
+        heading: 'COGS, True Profit, and the Cost of Tool Sprawl',
+        paragraphs: [
+          'In day-to-day profit calculations, both NexGen AI and BeProfit address the core blind spot of native Shopify reports: turning top-line sales into contribution margin. True Profit Radar inside NexGen AI runs database-level aggregations across live orders, COGS, ad spend, shipping, and gateway fees, surfacing daily summaries in the Cockpit & Morning Briefing.',
+          'Where tool sprawl becomes expensive is what happens right after you read a profit report. Suppose your report shows a skincare serum generating 54% net margin while a seasonal bundle drops to 9%. With a standalone profit tracker, you still need separate apps to check whether that high-margin serum will stock out in 10 days, rewrite its product metafields for AI search, publish comparison guides, and localize the product page for European markets.',
+          'NexGen AI replaces up to five disconnected Shopify subscriptions—profit analytics, stockout forecasting, SEO/GEO optimization, AI copy/blogging, and multilingual translation—under predictable $19.99 to $99.99 monthly tiers billed directly through Shopify.',
+        ],
+      },
+      {
+        heading: 'How Connecting Profit to GEO Changes Growth Efficiency',
+        paragraphs: [
+          'Most Shopify merchants optimize SEO or AI product feeds blindly, spending time and credits on low-margin clearance items. Because NexGen AI shares one data layer between True Profit Radar, Stockout Radar, and the 36-Check GEO Engine, you immediately see which profitable, well-stocked SKUs deserve priority placement in structured JSON-LD, Shopify Metafields, and your store /llms.txt index.',
+          'Add SHA-256 delta sync on bulk catalog updates—which avoids reprocessing unchanged products—and you get a feedback loop where margin intelligence drives organic customer acquisition across Google and ChatGPT Shopping without inflating paid ad budgets.',
+        ],
+      },
+      {
+        heading: 'Which One Should Your Shopify Store Choose?',
+        paragraphs: [
+          'Choosing between BeProfit and NexGen AI comes down to whether you only need financial reporting or want an execution-first operating system:',
+        ],
+        list: [
+          'Choose BeProfit if your store already has separate inventory planning, SEO/GEO, and translation apps you are locked into, and you strictly want dedicated accounting-style P&L and cohort reporting dashboards.',
+          'Choose NexGen AI if you want real-time True Profit Radar plus 14-day stockout protection, automated 36-check GEO & /llms.txt optimization, and predictable pricing that consolidates multiple Shopify apps into one native workspace.',
+          'Practical next step: Install NexGen AI on the 14-day Free Trial ($0) to run an instant 36-check store diagnostic and True Profit snapshot before committing to any paid analytics tier.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Can NexGen AI replace a dedicated Shopify profit tracker like BeProfit?',
+        answer:
+          'Yes, for most growing Shopify brands. NexGen AI includes True Profit Radar (tracking Revenue minus COGS, ad spend, shipping, and fees) plus the daily Morning Briefing starting on the Starter plan at $19.99/month.',
+      },
+      {
+        question: 'Does NexGen AI charge more as my monthly Shopify order volume grows?',
+        answer:
+          'NexGen AI uses clear tiered plans—14-day Free Trial ($0), Starter ($19.99/mo), Growth ($49.99/mo), and Scale ($99.99/mo)—billed natively through Shopify, making monthly SaaS costs predictable.',
+      },
+      {
+        question: 'What does NexGen AI include that standalone profit apps do not?',
+        answer:
+          'Beyond True Profit Radar, NexGen AI includes 14-Day Stockout Radar, a 36-Check AI & GEO Optimizer, live /llms.txt catalog indexing, SHA-256 delta-synced bulk optimization, Auto-Blog, Multilingual Localization, and a pgvector semantic search API.',
+      },
+    ],
+  },
+  {
     slug: 'shopify-true-profit-radar-guide',
     category: 'feature-guides',
     title:
